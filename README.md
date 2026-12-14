@@ -1,5 +1,7 @@
 # Virginia drought monitoring and four-week forecast
 
+![Virginia drought conditions by locality and weekly drought history](./map_and_history.png)
+
 Open map_and_history.png for the overview. Load locality_drought.geojson into QGIS and style by D1_or_worse_pct or mean_weekly_D1_or_worse_pct. weekly_usdm.csv contains the source observations.
 
 The 133 localities share 836 weekly dates from 2009-12-29 through 2025-12-30. The boundary source includes the former Bedford independent city (51515), which was removed because it has no observations in this USDM extract. D1 is the cumulative percent of locality area in moderate drought or worse.
