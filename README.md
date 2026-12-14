@@ -11,3 +11,18 @@ The four-week forecast CSV compares persistence (carry forward the latest observ
 Sources:
 - https://www.droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx
 - https://raw.githubusercontent.com/plotly/datasets/master/geojson-counties-fips.json
+
+## How to run
+
+Open `map_and_history.png` for the map and trend chart. Load
+`locality_drought.geojson` in QGIS and open `four_week_forecast.csv` to inspect
+the forecast by locality.
+
+To regenerate the outputs, place this folder alongside `01 Traffic Crash Hotspots`
+under `CGIT`. The shared build uses the source data in the crash project. Run
+these commands from the drought project folder:
+
+```powershell
+py -m pip install numpy matplotlib rasterio
+py .\build_vectors.py .. '..\01 Traffic Crash Hotspots\source-data'
+```
